@@ -1,0 +1,64 @@
+/* ==========================================================================
+   Service closed — same palette as the 404 page.
+   ========================================================================== */
+
+.cpx-page {
+  font-family: "Figtree", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  color: #fff;
+  background-color: #14061F;
+  background-image:
+    radial-gradient(65% 70% at 82% 18%, rgba(192, 132, 252, .38) 0%, rgba(192, 132, 252, 0) 62%),
+    radial-gradient(60% 60% at 4% 96%, rgba(236, 72, 153, .26) 0%, rgba(236, 72, 153, 0) 70%),
+    linear-gradient(150deg, #180B28 0%, #2A1140 48%, #3E0C52 100%);
+}
+
+.cpx-page *,
+.cpx-page *::before,
+.cpx-page *::after {
+  box-sizing: border-box;
+}
+
+.cpx-card {
+  width: 100%;
+  max-width: 480px;
+  text-align: center;
+}
+
+.cpx-logo {
+  display: block;
+  height: 48px;
+  width: auto;
+  max-width: 100%;
+  margin: 0 auto 32px;
+}
+
+.cpx-card h1 {
+  margin: 0 0 16px;
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.cpx-card p {
+  margin: 0 0 14px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #CFC6E4;
+}
+
+.cpx-card .cpx-contact {
+  margin-top: 28px;
+  font-size: 14px;
+}
+
+.cpx-contact a {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, .45);
+}
